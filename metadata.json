@@ -1,0 +1,7 @@
+{
+  "name": "Tổng kho Trung Anh",
+  "description": "Hệ thống quản lý bán hàng chuyên sỉ sen đá, cây cảnh và vật tư nông nghiệp.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
